@@ -1066,4 +1066,79 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 </script>
 
 </body>
+/* SEPANTA RESPONSIVE LAYOUT FIX */
+
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.container {
+  width: 92%;
+  max-width: 1150px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+section,
+header,
+footer,
+nav {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.grid {
+  width: 100%;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+
+.hero,
+.logo-section,
+.about,
+.contact {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 92%;
+  }
+
+  .section {
+    padding: 55px 0;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .hero-content {
+    padding: 60px 12px;
+  }
+
+  .nav-content {
+    width: 92%;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
 </html>
