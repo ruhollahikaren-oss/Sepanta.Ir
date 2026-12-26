@@ -30,6 +30,248 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
+<!-- SEPANTA STONE - LUXURY PREMIUM LOGO -->
+<section id="sepanta-premium-logo">
+
+<style>
+#sepanta-premium-logo {
+  direction: ltr;
+  position: relative;
+  padding: 75px 15px;
+  text-align: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at center, #302416 0%, #100d09 45%, #050505 100%);
+  font-family: Georgia, serif;
+  isolation: isolate;
+}
+
+#sepanta-premium-logo::before {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background: radial-gradient(circle,rgba(218,169,76,.14),transparent 70%);
+  pointer-events: none;
+}
+
+#sepanta-premium-logo .logo-circle {
+  position: relative;
+  width: min(85vw,390px);
+  aspect-ratio: 1;
+  margin: auto;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 35% 25%,#40301a,#17110a 55%,#050505);
+  border: 5px solid #bd9144;
+  box-shadow:
+    0 0 0 5px #17120b,
+    0 0 0 8px #e6bd68,
+    0 0 25px rgba(225,177,82,.75),
+    0 0 65px rgba(225,177,82,.2),
+    inset 0 0 45px #000;
+  animation: sepantaGlow 4s ease-in-out infinite;
+}
+
+#sepanta-premium-logo .logo-circle::before {
+  content:"";
+  position:absolute;
+  inset:9%;
+  border:3px solid #d6ad58;
+  border-radius:50%;
+  box-shadow:
+    0 0 15px rgba(224,179,91,.5),
+    inset 0 0 20px rgba(181,139,60,.3);
+}
+
+#sepanta-premium-logo .logo-circle::after {
+  content:"";
+  position:absolute;
+  inset:17%;
+  border:1px solid #9c752e;
+  border-radius:50%;
+}
+
+#sepanta-premium-logo .logo-center {
+  position:relative;
+  z-index:3;
+  width:76%;
+  padding:23px 5px;
+  border-top:2px solid #e8c879;
+  border-bottom:2px solid #e8c879;
+  background:linear-gradient(90deg,transparent,rgba(0,0,0,.85),transparent);
+  text-shadow:0 3px 5px #000;
+}
+
+#sepanta-premium-logo .logo-name {
+  font-size:clamp(34px,8vw,49px);
+  font-weight:bold;
+  letter-spacing:-2px;
+  line-height:1.15;
+  background:linear-gradient(
+    180deg,#fff5cf 0%,#edce7d 35%,#bd8834 70%,#ffe5a0 100%
+  );
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  filter:drop-shadow(2px 4px 3px #000);
+}
+
+#sepanta-premium-logo .logo-stone {
+  color:#e7c77f;
+  font-size:19px;
+  letter-spacing:9px;
+  margin-top:10px;
+  padding-left:9px;
+  text-shadow:0 0 12px rgba(230,189,104,.5);
+}
+
+#sepanta-premium-logo .stone-tag {
+  position:absolute;
+  z-index:5;
+  width:67px;
+  min-height:45px;
+  border:1px solid #d0a452;
+  border-radius:13px;
+  background:linear-gradient(145deg,#392a17,#080808);
+  color:#f1d18b;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:2px;
+  font-family:Tahoma,sans-serif;
+  font-size:10px;
+  box-shadow:
+    0 4px 12px #000,
+    0 0 12px rgba(206,160,71,.4),
+    inset 0 0 8px rgba(218,174,87,.15);
+  transform:translate(-50%,-50%);
+  transition:transform .35s ease,box-shadow .35s ease;
+}
+
+#sepanta-premium-logo .stone-tag:hover {
+  transform:translate(-50%,-50%) scale(1.13);
+  box-shadow:0 0 22px #d6ad58;
+}
+
+#sepanta-premium-logo .stone-tag span {
+  font-size:18px;
+  line-height:20px;
+}
+
+#sepanta-premium-logo .tag-1 {top:8%;left:50%}
+#sepanta-premium-logo .tag-2 {top:22%;left:82%}
+#sepanta-premium-logo .tag-3 {top:50%;left:92%}
+#sepanta-premium-logo .tag-4 {top:78%;left:82%}
+#sepanta-premium-logo .tag-5 {top:92%;left:50%}
+#sepanta-premium-logo .tag-6 {top:78%;left:18%}
+#sepanta-premium-logo .tag-7 {top:50%;left:8%}
+#sepanta-premium-logo .tag-8 {top:22%;left:18%}
+
+#sepanta-premium-logo .logo-caption {
+  margin-top:38px;
+  color:#f0d08a;
+  font-size:18px;
+  letter-spacing:5px;
+  text-shadow:0 0 15px rgba(218,169,76,.6);
+}
+
+#sepanta-premium-logo .logo-subtitle {
+  color:#c6ad7d;
+  font-family:Tahoma,sans-serif;
+  font-size:13px;
+  margin-top:12px;
+  line-height:2;
+}
+
+@keyframes sepantaGlow {
+  0%,100% {
+    filter:brightness(1);
+    box-shadow:
+      0 0 0 5px #17120b,
+      0 0 0 8px #e6bd68,
+      0 0 25px rgba(225,177,82,.65),
+      inset 0 0 45px #000;
+  }
+  50% {
+    filter:brightness(1.2);
+    box-shadow:
+      0 0 0 5px #17120b,
+      0 0 0 8px #f4d58c,
+      0 0 45px rgba(225,177,82,.9),
+      0 0 75px rgba(225,177,82,.25),
+      inset 0 0 45px #000;
+  }
+}
+
+@media(max-width:420px) {
+  #sepanta-premium-logo {
+    padding:55px 8px;
+  }
+
+  #sepanta-premium-logo .stone-tag {
+    width:55px;
+    min-height:39px;
+    font-size:9px;
+  }
+
+  #sepanta-premium-logo .stone-tag span {
+    font-size:15px;
+  }
+
+  #sepanta-premium-logo .logo-name {
+    font-size:clamp(30px,8vw,39px);
+  }
+
+  #sepanta-premium-logo .logo-stone {
+    font-size:16px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  #sepanta-premium-logo .logo-circle {
+    animation:none;
+  }
+
+  #sepanta-premium-logo .stone-tag {
+    transition:none;
+  }
+}
+</style>
+
+<div class="logo-circle">
+
+  <div class="logo-center">
+    <div class="logo-name">Sepanta</div>
+    <div class="logo-stone">STONE</div>
+  </div>
+
+  <div class="stone-tag tag-1"><span>🏔️</span>تراورتن</div>
+  <div class="stone-tag tag-2"><span>💎</span>مرمریت</div>
+  <div class="stone-tag tag-3"><span>🪨</span>گرانیت</div>
+  <div class="stone-tag tag-4"><span>✨</span>مرمر</div>
+  <div class="stone-tag tag-5"><span>🔹</span>چینی</div>
+  <div class="stone-tag tag-6"><span>🌑</span>لایم‌استون</div>
+  <div class="stone-tag tag-7"><span>🧱</span>سنداستون</div>
+  <div class="stone-tag tag-8"><span>💠</span>دکوراتیو</div>
+
+</div>
+
+<div class="logo-caption">SEPANTA STONE</div>
+
+<div class="logo-subtitle">
+  عرضه و توزیع انواع سنگ‌های ساختمانی
+</div>
+
+</section>
+<!-- END SEPANTA PREMIUM LOGO -->
 
 font-family:Tahoma,Arial,sans-serif;
 background:#101214;color:#fff;line-height:1.9
