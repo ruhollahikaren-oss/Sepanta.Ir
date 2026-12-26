@@ -1,29 +1,74 @@
 <!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sepanta Stone</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;900&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#0e0c09;color:#eee6d6;font:17px/2 Tahoma,sans-serif;text-align:center}
-section{padding:60px 20px;max-width:800px;margin:auto}
-.hero{min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
-.hero img{width:100%;max-width:520px;animation:in 1.8s ease both}
-@keyframes in{from{opacity:0;transform:scale(.7) rotate(-20deg)}}
-h1,h2{color:#f6e3ab;line-height:1.6}
-a,button{display:inline-block;margin:6px;padding:8px 22px;border:1px solid #d9ae55;background:none;color:#f6e3ab;font:16px Tahoma;text-decoration:none}
-#slab{height:260px;border:2px solid #d9ae55;margin:20px 0}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:#0b0907;color:#eee6d6;font:300 17px/2 Vazirmatn,Tahoma;text-align:center;overflow-x:hidden}
+#dust{position:fixed;inset:0;pointer-events:none;z-index:5}
+#bar{position:fixed;top:0;right:0;height:3px;width:0;background:#f6e3ab;z-index:9}
+section{max-width:700px;margin:auto;padding:60px 18px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.ring{width:min(88vw,460px);aspect-ratio:1;border-radius:50%;padding:5px;position:relative;animation:pop 1.6s cubic-bezier(.2,1.4,.4,1) both;transition:transform .2s}
+.ring:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(#0b0907,#d9ae55,#fff3c4,#d9ae55,#0b0907 60%,#d9ae55,#0b0907);animation:spin 4s linear infinite;box-shadow:0 0 70px #d9ae5555}
+.ring img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;transform:scale(1)}
+h1,h2{font-weight:900;line-height:1.7;background:linear-gradient(100deg,#b8862f 20%,#fff6d0 50%,#b8862f 80%);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 3s linear infinite}
+h1{font-size:clamp(28px,8vw,46px);margin-top:24px}h2{font-size:30px}
+.btn{display:inline-block;margin:14px 6px;padding:10px 32px;border:1px solid #d9ae55;border-radius:40px;color:#f6e3ab;text-decoration:none}
+.gold{background:#d9ae55;color:#0b0907;font-weight:900;animation:pulse 2s infinite}
+.card{margin:40px 0;opacity:0;transform:perspective(800px) rotateX(35deg) translateY(80px);transition:1s}
+.card.on{opacity:1;transform:none}
+.slab{position:relative;border:2px solid #d9ae55;box-shadow:0 25px 50px #000,0 0 30px #d9ae5533;--x:50%;--y:50%}
+.slab canvas{display:block;width:100%}
+.slab:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--x) var(--y),#fff5,transparent 35%);pointer-events:none}
+h3{color:#f6e3ab;font-size:22px;margin-top:10px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pop{from{opacity:0;scale:.2;rotate:-180deg}}
+@keyframes shine{to{background-position:-200%}}
+@keyframes pulse{50%{box-shadow:0 0 30px #d9ae55}}
 </style></head><body>
-<section class="hero"><img src="IMG_20261226_210544.jpg" alt="Sepanta Stone">
-<h1>شکوه سنگ، ماندگاری طلا</h1><a href="#s">دیدن سنگ‌ها</a></section>
-<section id="s"><h2>سنگ خود را انتخاب کنید</h2>
-<div id="slab"></div>
-<button onclick="show(0)">مرمریت</button><button onclick="show(1)">گرانیت</button><button onclick="show(2)">تراورتن</button><button onclick="show(3)">اونیکس</button>
-<p><small>طرح‌ها نمادین هستند و عکس محصول نیستند.</small></p></section>
-<section><h2>کاربردها</h2><p>کف و پله، نما، کانتر، دیوار دکوراتیو</p></section>
-<section><h2>مشاوره و سفارش</h2><p>شماره تماس به‌زودی</p></section>
+<div id="bar"></div><canvas id="dust"></canvas>
+<section class="hero">
+<div class="ring" id="logo"><img src="IMG_20261226_210544.jpg" alt="Sepanta Stone"></div>
+<h1>زیبایی طبیعت در دستان شما</h1>
+<a class="btn" href="#p">ورود به گالری</a></section>
+<section id="p"><h2>شکوه اسلب</h2>
+<p>انگشت خود را روی سنگ بکشید</p><div id="g"></div>
+<p><small>تصاویر سنگ شبیه‌سازی دیجیتال‌اند و عکس محصول نیستند.</small></p></section>
+<section><h2>مشاوره و سفارش</h2><p>نوشهر، کمربندی</p>
+<a class="btn gold" href="tel:09113953274">تماس: ۰۹۱۱۳۹۵۳۲۷۴</a></section>
 <script>
-var S=["linear-gradient(35deg,#15130f 45%,#d9ae55 46%,#15130f 48%,#15130f 70%,#d9ae55 71%,#15130f 72%)",
-"radial-gradient(#d9ae55 1px,#2b2927 2px) 0 0/15px 17px",
-"repeating-linear-gradient(176deg,#c9b08a 0 14px,#b59a72 16px 19px,#d8c3a0 21px 40px)",
-"repeating-radial-gradient(ellipse at 30% 120%,#e8b860 0 18px,#8a5a1f 30px,#f6e3ab 46px)"];
-function show(i){document.getElementById("slab").style.background=S[i]}
-show(0)
+var R=Math.random;
+function stone(c,t){
+var x=c.getContext("2d"),W=c.width=800,H=c.height=500;
+var base=["#9a9a98","#100e0d","#ecebe8","#07080b"][t];
+x.fillStyle=base;x.fillRect(0,0,W,H);
+function vein(y,col,w,amp,slope){
+x.beginPath();x.strokeStyle=col;x.lineWidth=w;var p=R()*9;
+for(var i=0;i<=W;i+=8)x.lineTo(i,y+Math.sin(i/90+p)*amp+i*slope+R()*7);
+x.stroke()}
+var i,j;
+if(t==0)for(i=0;i<110;i++)vein(R()*560-30,["#eee","#333","#ccc","#77601f","#111"][i%5],R()*9+1,22,0);
+if(t==1)for(i=0;i<45;i++){var a=R()*W,b=R()*H;for(j=0;j<90;j++){x.fillStyle=["#e9d3ae","#b98f55","#fff1da"][j%3];x.beginPath();x.arc(a+(R()-.5)*130,b+(R()-.5)*45+(R()-.5)*30,R()*5,0,7);x.fill()}}
+if(t==2)for(i=0;i<70;i++)vein(R()*900-100,"rgba(100,105,115,"+R()*.25+")",R()*4,8,-.45);
+if(t==3){for(i=0;i<25;i++)vein(R()*H,"#cfd2d655",R()*2,9,0);[90,330,400].forEach(function(y){vein(y,"#aaa9a4",18,20,0);vein(y,"#eee",5,20,0)})}
+for(i=0;i<7000;i++){x.fillStyle=R()<.5?"#fff2":"#0003";x.fillRect(R()*W,R()*H,2,2)}
+}
+var io=new IntersectionObserver(function(e){e.forEach(function(a){if(a.isIntersecting)a.target.classList.add("on")})});
+["سیلور استریم","مشکی طلایی","سفید رگه‌دار","مشکی موج‌دار"].forEach(function(n,t){
+var d=document.createElement("div");d.className="card";
+d.innerHTML='<div class="slab"><canvas></canvas></div><h3>'+n+'</h3>';
+g.appendChild(d);stone(d.querySelector("canvas"),t);io.observe(d);
+var s=d.firstChild;
+s.onpointermove=s.onpointerdown=function(e){var r=s.getBoundingClientRect();s.style.setProperty("--x",e.clientX-r.left+"px");s.style.setProperty("--y",e.clientY-r.top+"px")};
+});
+onpointermove=function(e){logo.style.transform="perspective(700px) rotateY("+(e.clientX/innerWidth-.5)*30+"deg) rotateX("+(.5-e.clientY/innerHeight)*20+"deg)"};
+onscroll=function(){bar.style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+"%"};
+var k=dust.getContext("2d"),P=[];
+function size(){dust.width=innerWidth;dust.height=innerHeight}size();onresize=size;
+for(var i=0;i<80;i++)P.push([R()*innerWidth,R()*innerHeight,R()*2+.4,R()+.2]);
+(function f(){k.clearRect(0,0,dust.width,dust.height);
+P.forEach(function(p){p[1]-=p[3];if(p[1]<0){p[1]=dust.height;p[0]=R()*dust.width}
+k.fillStyle="rgba(246,215,130,"+(.3+R()*.6)+")";k.beginPath();k.arc(p[0],p[1],p[2],0,7);k.fill()});
+requestAnimationFrame(f)})();
 </script></body></html>
