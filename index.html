@@ -113,4 +113,23 @@ var all=document.querySelectorAll("section");
 all[all.length-1].before(sec);
 })();
 </script>
+<style>
+.lights{position:fixed;top:4px;left:0;right:0;display:flex;justify-content:space-around;z-index:8;pointer-events:none}
+.lights i{width:9px;height:13px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c);animation:bl 1.2s infinite alternate}
+@keyframes bl{to{opacity:.2}}
+.snow{position:fixed;top:-20px;color:#fff;pointer-events:none;z-index:7;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+</style>
+<script>
+(function(){
+var C=["#ff4d4d","#ffd35c","#46d37a","#5ab0ff"],b=document.body;
+var l=document.createElement("div");l.className="lights";
+for(var i=0;i<16;i++)l.innerHTML+='<i style="--c:'+C[i%4]+';animation-delay:'+i%4*.3+'s"></i>';
+b.appendChild(l);
+for(var i=0;i<30;i++){var f=document.createElement("span");f.className="snow";f.textContent="❄";
+f.style.cssText="left:"+Math.random()*97+"%;font-size:"+(8+Math.random()*14)+"px;opacity:.7;animation-duration:"+(7+Math.random()*9)+"s;animation-delay:-"+Math.random()*16+"s";b.appendChild(f)}
+var dots="",P=[[150,80],[130,120],[175,125],[115,170],[155,160],[195,178],[95,220],[140,215],[185,225],[215,230]];
+P.forEach(function(p,i){dots+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="7" fill="'+C[i%4]+'"/>'});
+var s=document.createElement("section");
+s.innerHTML='<svg viewBox="0 0 300 300" width="260"><path d="M150 40L200 115H175L225 185H195L250 250H50L105 185H75L125 115H100Z" fill="#14402a" stroke="#d9ae55" stroke-width="4"/><rect x="133" y="250" width="34" height="35" fill="#8a6a30"/><path d="M150 8l9 21 23 2-18 15 6 23-20-13-20 13 6-23-18-15 23-2z" fill="#ffd35c"/>'+dots+'</svg><h2>کریسمس و سال نو مبارک</h2><p>از طرف سپنتا استون، سالی درخشان برایتان آرزو می‌کنیم.
 </body></html>
