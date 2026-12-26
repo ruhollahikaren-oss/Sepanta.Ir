@@ -75,4 +75,31 @@ requestAnimationFrame(f)})();
 </script>
 <style>html,body{overflow-x:hidden;width:100%;touch-action:pan-y}#logo{transform:none!important}section{overflow:hidden}.wa{background:#25d366!important;border-color:#25d366!important;color:#06210f!important;font-weight:900}</style>
 <script>document.querySelector(".gold").insertAdjacentHTML("afterend",'<br><a class="btn wa" href="https://wa.me/989113953274">پیام در واتساپ</a>')</script>
+<script>
+(function(){
+var L=[
+["مرمریت","Marble","سنگ دگرگونی با رگه‌های زیبا. مناسب دیوار، کف داخلی و میز."],
+["گرانیت","Granite","سخت و مقاوم. مناسب پله، کف پرتردد و کانتر آشپزخانه."],
+["تراورتن","Travertine","سنگ متخلخل با رنگ گرم. پرکاربرد در نمای ساختمان."],
+["اونیکس","Onyx","رگه‌دار و خاص، برخی انواعش نور را عبور می‌دهند. مناسب دکور."],
+["کوارتزیت","Quartzite","بسیار سخت با ظاهری شبیه مرمر. مناسب کانتر."],
+["سنگ آهک","Limestone","نرم‌تر و خوش‌تراش. مناسب نما و تزیینات."],
+["بازالت","Basalt","سنگ آتشفشانی تیره و مقاوم. مناسب محوطه و کف."],
+["ماسه‌سنگ","Sandstone","بافت دانه‌ای و طبیعی. مناسب نما و فضای باز."],
+["اسلیت","Slate","سنگ لایه‌لایه و تیره. مناسب کف، دیوار و سقف شیبدار."],
+["گابرو","Gabbro","سنگ تیره و دانه‌درشت، در بازار گاهی گرانیت مشکی نامیده می‌شود."]];
+var sec=document.createElement("section");
+sec.innerHTML="<h2>۱۰ سنگ معروف</h2><p><small>عکس‌ها نمونهٔ عمومی از ویکی‌پدیا هستند، نه محصولات ما.</small></p>";
+L.forEach(function(s){
+var d=document.createElement("div");
+d.innerHTML='<img alt="'+s[0]+'" style="width:100%;height:240px;object-fit:cover;border:2px solid #d9ae55;margin-top:30px"><h3>'+s[0]+'</h3><p>'+s[2]+'</p><a href="https://en.wikipedia.org/wiki/'+s[1]+'" style="color:#d9ae55"><small>منبع عکس</small></a>';
+sec.appendChild(d);
+fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+s[1])
+.then(function(r){return r.json()})
+.then(function(j){d.querySelector("img").src=j.thumbnail.source});
+});
+var all=document.querySelectorAll("section");
+all[all.length-1].before(sec);
+})();
+</script>
 </body></html>
