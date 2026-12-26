@@ -136,4 +136,36 @@ var n=0;s.onclick=function(){n++;s.querySelectorAll("circle").forEach(function(c
 document.querySelector("section.hero").after(s);
 })();
 </script>
+<script>
+(function(){
+var end=new Date("2027-01-01T00:00:00+03:30").getTime();
+if(location.hash=="#test")end=Date.now()+8000;
+var s=document.createElement("section");
+s.innerHTML='<h2>شمارش معکوس ۲۰۲۷</h2><p id="cd" style="font-size:22px;color:#f6e3ab"></p><div id="gift" style="font-size:130px;line-height:1.4">🎁</div>';
+document.querySelector("section.hero").after(s);
+var cd=s.querySelector("#cd"),gift=s.querySelector("#gift"),done=false;
+function n(x){return Math.floor(x).toLocaleString("fa-IR")}
+function boom(){
+gift.textContent="🎉";cd.textContent="سال ۲۰۲۷ مبارک!";
+s.scrollIntoView({behavior:"smooth"});
+var E=["✨","🎊","⭐","❄️","💥","🎈"];
+for(var i=0;i<120;i++){
+var p=document.createElement("span");p.textContent=E[i%6];
+p.style.cssText="position:fixed;left:50%;top:50%;font-size:26px;z-index:99;pointer-events:none";
+document.body.appendChild(p);
+var a=Math.random()*6.28,r=80+Math.random()*350;
+p.animate([{transform:"translate(0,0) scale(.3)",opacity:1},{transform:"translate("+Math.cos(a)*r+"px,"+Math.sin(a)*r*1.5+"px) rotate(720deg) scale(1.3)",opacity:0}],{duration:1500+Math.random()*2000,easing:"cubic-bezier(.1,.8,.3,1)",fill:"forwards"});
+setTimeout(function(e){e.remove()},3600,p);
+}}
+function tick(){
+var t=(end-Date.now())/1000;
+if(t<=0){if(!done){done=true;boom()}return}
+cd.textContent=n(t/86400)+" روز، "+n(t/3600%24)+" ساعت، "+n(t/60%60)+" دقیقه، "+n(t%60)+" ثانیه";
+if(t<10)gift.animate([{rotate:"-15deg"},{rotate:"15deg"},{rotate:"0deg"}],300);
+setTimeout(tick,1000);
+}
+tick();
+gift.onclick=function(){if(done)boom()};
+})();
+</script>
 </body></html>
