@@ -299,6 +299,20 @@ section{padding:55px 0}
 <p>تمامی حقوق این وب‌سایت متعلق به <strong>سپنتا</strong> است.</p>
 <p>© 2026</p>
 </footer>
-
+<script>
+(function(d,t) {
+    var BASE_URL="https://chat.talkito.ir";
+    var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+    g.src=BASE_URL+"/widget/sdk.js";
+    g.async=true;
+    s.parentNode.insertBefore(g,s);
+    g.onload=function(){
+        window.chatwootSDK.run({
+            websiteToken: 'meJiqzyf9qvk1xqytHTVwVDH',
+            baseUrl: BASE_URL
+        })
+    }
+})(document,"script");
+</script>
 </body>
 </html>
