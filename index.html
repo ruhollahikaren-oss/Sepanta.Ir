@@ -131,5 +131,9 @@ f.style.cssText="left:"+Math.random()*97+"%;font-size:"+(8+Math.random()*14)+"px
 var dots="",P=[[150,80],[130,120],[175,125],[115,170],[155,160],[195,178],[95,220],[140,215],[185,225],[215,230]];
 P.forEach(function(p,i){dots+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="7" fill="'+C[i%4]+'"/>'});
 var s=document.createElement("section");
-s.innerHTML='<svg viewBox="0 0 300 300" width="260"><path d="M150 40L200 115H175L225 185H195L250 250H50L105 185H75L125 115H100Z" fill="#14402a" stroke="#d9ae55" stroke-width="4"/><rect x="133" y="250" width="34" height="35" fill="#8a6a30"/><path d="M150 8l9 21 23 2-18 15 6 23-20-13-20 13 6-23-18-15 23-2z" fill="#ffd35c"/>'+dots+'</svg><h2>کریسمس و سال نو مبارک</h2><p>از طرف سپنتا استون، سالی درخشان برایتان آرزو می‌کنیم.
+s.innerHTML='<svg viewBox="0 0 300 300" width="260"><path d="M150 40L200 115H175L225 185H195L250 250H50L105 185H75L125 115H100Z" fill="#14402a" stroke="#d9ae55" stroke-width="4"/><rect x="133" y="250" width="34" height="35" fill="#8a6a30"/><path d="M150 8l9 21 23 2-18 15 6 23-20-13-20 13 6-23-18-15 23-2z" fill="#ffd35c"/>'+dots+'</svg><h2>کریسمس و سال نو مبارک</h2><p>از طرف سپنتا استون، سالی درخشان برایتان آرزو می‌کنیم.</p>';
+var n=0;s.onclick=function(){n++;s.querySelectorAll("circle").forEach(function(c,i){c.setAttribute("fill",C[(i+n)%4])})};
+document.querySelector("section.hero").after(s);
+})();
+</script>
 </body></html>
