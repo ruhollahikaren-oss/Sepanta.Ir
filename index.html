@@ -1,0 +1,29 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sepanta Stone</title>
+<style>
+body{margin:0;background:#0e0c09;color:#eee6d6;font:17px/2 Tahoma,sans-serif;text-align:center}
+section{padding:60px 20px;max-width:800px;margin:auto}
+.hero{min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.hero img{width:100%;max-width:520px;animation:in 1.8s ease both}
+@keyframes in{from{opacity:0;transform:scale(.7) rotate(-20deg)}}
+h1,h2{color:#f6e3ab;line-height:1.6}
+a,button{display:inline-block;margin:6px;padding:8px 22px;border:1px solid #d9ae55;background:none;color:#f6e3ab;font:16px Tahoma;text-decoration:none}
+#slab{height:260px;border:2px solid #d9ae55;margin:20px 0}
+</style></head><body>
+<section class="hero"><img src="1000130155.jpg" alt="Sepanta Stone">
+<h1>شکوه سنگ، ماندگاری طلا</h1><a href="#s">دیدن سنگ‌ها</a></section>
+<section id="s"><h2>سنگ خود را انتخاب کنید</h2>
+<div id="slab"></div>
+<button onclick="show(0)">مرمریت</button><button onclick="show(1)">گرانیت</button><button onclick="show(2)">تراورتن</button><button onclick="show(3)">اونیکس</button>
+<p><small>طرح‌ها نمادین هستند و عکس محصول نیستند.</small></p></section>
+<section><h2>کاربردها</h2><p>کف و پله، نما، کانتر، دیوار دکوراتیو</p></section>
+<section><h2>مشاوره و سفارش</h2><p>شماره تماس به‌زودی</p></section>
+<script>
+var S=["linear-gradient(35deg,#15130f 45%,#d9ae55 46%,#15130f 48%,#15130f 70%,#d9ae55 71%,#15130f 72%)",
+"radial-gradient(#d9ae55 1px,#2b2927 2px) 0 0/15px 17px",
+"repeating-linear-gradient(176deg,#c9b08a 0 14px,#b59a72 16px 19px,#d8c3a0 21px 40px)",
+"repeating-radial-gradient(ellipse at 30% 120%,#e8b860 0 18px,#8a5a1f 30px,#f6e3ab 46px)"];
+function show(i){document.getElementById("slab").style.background=S[i]}
+show(0)
+</script></body></html>
