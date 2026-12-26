@@ -1,4 +1,20 @@
  href="https://wa.me/989113953274"
+    <script>
+      (function(d,t) {
+        var BASE_URL="https://chat.talkito.ir";
+        var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+        g.src=BASE_URL+"/widget/sdk.js";
+        g.async = true;
+        s.parentNode.insertBefore(g,s);
+        g.onload=function(){
+          window.chatwootSDK.run({
+            websiteToken: 'meJiqzyf9qvk1xqytHTVwVDH',
+            baseUrl: BASE_URL
+          })
+        }
+      })(document,"script");
+    </script>
+    
 target="_blank"
 style="position:fixed;bottom:20px;left:20px;z-index:9999;background:#168c55;color:white;padding:13px 20px;border-radius:30px;font-weight:bold">
 واتساپ سپنتا
