@@ -5,12 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sepanta Stone</title>
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;overflow:hidden;background:radial-gradient(#2a2110,#050505 70%);color:#e8c977}
-.box{position:relative;width:min(94vw,80vh);aspect-ratio:1}
-.logo{position:absolute;inset:23%;border-radius:50%;overflow:hidden;box-shadow:0 0 60px #d4af37;animation:in 1.8s both}
-.logo img{width:100%;height:100%;transform:scale(1.1)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;overscroll-behavior:none;touch-action:none;background:#050505}
+body{display:flex;align-items:center;justify-content:center;background:radial-gradient(#2a2110,#050505 70%)}
+.box{position:relative;flex:none;width:min(94vw,80vh);height:min(94vw,80vh)}
+.logo{position:absolute;inset:21%;border-radius:50%;overflow:hidden;box-shadow:0 0 60px #d4af37;animation:in 1.8s both}
+.logo img{width:100%;height:100%;object-fit:cover;transform:scale(1.1)}
 .ring{position:absolute;inset:0;animation:spin 40s linear infinite}
-.ring i{position:absolute;width:15%;aspect-ratio:1;margin:-7.5%;border-radius:50%;border:2px solid #d4af37;left:calc(50% + var(--x)*40%);top:calc(50% + var(--y)*40%);background:linear-gradient(135deg,var(--a),var(--b) 45%,var(--a) 55%,var(--b))}
+.ring i{position:absolute;width:15%;height:15%;margin:-7.5%;border-radius:50%;border:2px solid #d4af37;left:calc(50% + var(--x)*40%);top:calc(50% + var(--y)*40%);background:linear-gradient(135deg,var(--a),var(--b) 45%,var(--a) 55%,var(--b))}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes in{from{opacity:0;transform:scale(.3) rotate(-120deg)}}
 </style>
@@ -27,7 +29,4 @@ body{margin:0;min-height:100vh;display:grid;place-items:center;overflow:hidden;b
     <i style="--x:-1;--y:0;--a:#b54;--b:#410"></i>
     <i style="--x:-.7;--y:-.7;--a:#36b;--b:#014"></i>
   </div>
-  <div class="logo"><img src="1000130155.jpg" alt="Sepanta Stone"></div>
-</div>
-</body>
-</html>
+  <div class="logo"><img id="logo" alt=""></
