@@ -314,6 +314,358 @@ section{padding:55px 0}
 })(document,"script");
 </script>
 </body>
+
+<!-- SEPANTA STONE CATALOG -->
+<section id="sepanta-catalog" dir="rtl">
+<style>
+#sepanta-catalog {
+  background:#101010;
+  color:#eee;
+  padding:55px 16px;
+  font-family:Tahoma,Arial,sans-serif;
+}
+#sepanta-catalog * {box-sizing:border-box}
+#sepanta-catalog .catalog-head {
+  text-align:center;
+  margin-bottom:30px;
+}
+#sepanta-catalog h2 {
+  color:#d7b56d;
+  font-size:30px;
+  margin:0 0 12px;
+}
+#sepanta-catalog .intro {
+  color:#bbb;
+  line-height:2;
+}
+#sepanta-catalog .search {
+  display:block;
+  width:100%;
+  max-width:500px;
+  margin:25px auto;
+  padding:14px;
+  border:1px solid #b89550;
+  border-radius:12px;
+  background:#1b1b1b;
+  color:white;
+  font-size:15px;
+}
+#sepanta-catalog .filters {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:9px;
+  margin-bottom:30px;
+}
+#sepanta-catalog .filter {
+  background:#222;
+  border:1px solid #a98749;
+  color:#e4c47d;
+  padding:10px 15px;
+  border-radius:20px;
+  cursor:pointer;
+}
+#sepanta-catalog .filter.active {
+  background:#c5a15b;
+  color:#111;
+}
+#sepanta-catalog .grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:20px;
+  max-width:1200px;
+  margin:auto;
+}
+#sepanta-catalog .stone {
+  background:#1b1b1b;
+  border:1px solid #383027;
+  border-radius:15px;
+  overflow:hidden;
+  transition:.25s;
+}
+#sepanta-catalog .stone:hover {
+  transform:translateY(-5px);
+  border-color:#c5a15b;
+}
+#sepanta-catalog .stone img {
+  width:100%;
+  height:205px;
+  object-fit:cover;
+  display:block;
+  background:#292929;
+}
+#sepanta-catalog .info {padding:17px}
+#sepanta-catalog .info h3 {
+  color:#dfbd75;
+  margin:0 0 12px;
+  font-size:19px;
+}
+#sepanta-catalog .info p {
+  color:#ccc;
+  font-size:13px;
+  line-height:2;
+  margin:5px 0;
+}
+#sepanta-catalog .details {
+  border-top:1px solid #39332a;
+  margin-top:12px;
+  padding-top:10px;
+}
+#sepanta-catalog .whatsapp {
+  display:block;
+  text-align:center;
+  background:#168c55;
+  color:white;
+  text-decoration:none;
+  padding:12px;
+  border-radius:9px;
+  margin-top:15px;
+  font-weight:bold;
+}
+#sepanta-catalog .whatsapp:hover {background:#20a66a}
+#sepanta-catalog .empty {
+  text-align:center;
+  color:#ccc;
+  grid-column:1/-1;
+  padding:30px;
+}
+#sepanta-catalog .note {
+  text-align:center;
+  color:#aaa;
+  margin-top:35px;
+  line-height:2;
+  font-size:13px;
+}
+</style>
+
+<div class="catalog-head">
+  <h2>کلکسیون سنگ‌های سپنتا</h2>
+  <p class="intro">
+    انتخابی از زیباترین سنگ‌های ساختمانی ایران<br>
+    کیفیت، اصالت و زیبایی در کنار هم
+  </p>
+</div>
+
+<input class="search" id="stoneSearch"
+placeholder="جست‌وجوی نام سنگ، رنگ یا کاربرد..."
+type="search">
+
+<div class="filters" id="stoneFilters">
+  <button class="filter active" data-type="all">همه سنگ‌ها</button>
+  <button class="filter" data-type="travertine">تراورتن</button>
+  <button class="filter" data-type="marble">مرمریت</button>
+  <button class="filter" data-type="granite">گرانیت</button>
+  <button class="filter" data-type="onyx">مرمر</button>
+  <button class="filter" data-type="crystal">چینی</button>
+  <button class="filter" data-type="limestone">لایم‌استون</button>
+  <button class="filter" data-type="sandstone">سنداستون</button>
+  <button class="filter" data-type="decorative">دکوراتیو</button>
+</div>
+
+<div class="grid" id="stoneGrid">
+
+<!-- TRAVERTINE -->
+<article class="stone" data-type="travertine">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700" alt="سنگ تراورتن">
+<div class="info">
+<h3>سنگ تراورتن</h3>
+<p>رنگ: سفید، کرم، شکلاتی، سیلور</p>
+<div class="details">
+<p>معدن: معادن مختلف ایران</p>
+<p>فرآوری: صیقلی، چرمی و تیشه‌ای</p>
+<p>کاربرد: نمای ساختمان و دیوار</p>
+<p>ویژگی: بافت طبیعی و تنوع رنگ</p>
+</div>
+<a class="whatsapp" target="_blank" rel="noopener"
+href="https://wa.me/989113953274?text=سلام، درباره سنگ تراورتن سپنتا اطلاعات می‌خواهم.">
+استعلام قیمت در واتساپ
+</a>
+</div>
+</article>
+
+<!-- MARBLE -->
+<article class="stone" data-type="marble">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=700" alt="سنگ مرمریت">
+<div class="info">
+<h3>سنگ مرمریت</h3>
+<p>رنگ: کرم، سفید، طوسی، قهوه‌ای</p>
+<div class="details">
+<p>معدن: معادن مختلف ایران</p>
+<p>فرآوری: صیقلی، چرمی و هوند</p>
+<p>کاربرد: کف، دیوار و راه‌پله</p>
+<p>ویژگی: طرح‌های طبیعی و متنوع</p>
+</div>
+<a class="whatsapp" target="_blank" rel="noopener"
+href="https://wa.me/989113953274?text=سلام، درباره سنگ مرمریت سپنتا اطلاعات می‌خواهم.">
+استعلام قیمت در واتساپ
+</a>
+</div>
+</article>
+
+<!-- GRANITE -->
+<article class="stone" data-type="granite">
+<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=700" alt="سنگ گرانیت">
+<div class="info">
+<h3>سنگ گرانیت</h3>
+<p>رنگ: مشکی، سفید، طوسی، صورتی</p>
+<div class="details">
+<p>معدن: معادن مختلف ایران</p>
+<p>فرآوری: صیقلی و فلیم</p>
+<p>کاربرد: کف، پله و محوطه</p>
+<p>ویژگی: سختی و مقاومت سایشی بالا</p>
+</div>
+<a class="whatsapp" target="_blank" rel="noopener"
+href="https://wa.me/989113953274?text=سلام، درباره سنگ گرانیت سپنتا اطلاعات می‌خواهم.">
+استعلام قیمت در واتساپ
+</a>
+</div>
+</article>
+
+<!-- ONYX -->
+<article class="stone" data-type="onyx">
+<img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=700" alt="سنگ مرمر">
+<div class="info">
+<h3>سنگ مرمر</h3>
+<p>رنگ: سفید، سبز، عسلی و صورتی</p>
+<div class="details">
+<p>معدن: معادن مختلف ایران</p>
+<p>فرآوری: صیقلی و اسلب</p>
+<p>کاربرد: دیوارهای لوکس و دکوراسیون</p>
+<p>ویژگی: بعضی نمونه‌ها نورگذر هستند</p>
+</div>
+<a class="whatsapp" target="_blank" rel="noopener"
+href="https://wa.me/989113953274?text=سلام، درباره سنگ مرمر سپنتا اطلاعات می‌خواهم.">
+استعلام قیمت در واتساپ
+</a>
+</div>
+</article>
+
+<!-- CRYSTAL -->
+<article class="stone" data-type="crystal">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=700" alt="سنگ چینی کریستال">
+<div class="info">
+<h3>سنگ چینی (کریستال)</h3>
+<p>رنگ: سفید، طوسی و خطوط تیره</p>
+<div class="details">
+<p>معدن: معادن مختلف ایران</p>
+<p>فرآوری: صیقلی و اسلب</p>
+<p>کاربرد: نما، کف و دیوار</p>
+<p>ویژگی: بافت بلوری و ظاهر روشن</p>
+</div>
+<a class="whatsapp" target="_blank" rel="noopener"
+href="https://wa.me/989113953274?text=سلام، درباره سنگ چینی سپنتا اطلاعات می‌خواهم.">
+استعلام قیمت در واتساپ
+</a>
+</div>
+</article>
+
+<!-- LIMESTONE -->
+<article class="stone" data-type="limestone">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700" alt="سنگ لایم استون">
+<div class="info">
+<h3>سنگ لایم‌استون</h3>
+<p>رنگ: سفید و کرم</p>
+<div class="details">
+<p>معدن: معادن مختلف ایران</p>
+<p>فرآوری: صیقلی و هوند</p>
+<p>کاربرد: دیوار و فضاهای داخلی</p>
+<p>ویژگی: ظاهر ساده و یکدست</p>
+</div>
+<a class="whatsapp" target="_blank" rel="noopener"
+href="https://wa.me/989113953274?text=سلام، درباره سنگ لایم استون سپنتا اطلاعات می‌خواهم.">
+استعلام قیمت در واتساپ
+</a>
+</div>
+</article>
+
+<!-- SANDSTONE -->
+<article class="stone" data-type="sandstone">
+<img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=700" alt="سنگ سنداستون">
+<div class="info">
+<h3>سنگ سنداستون</h3>
+<p>رنگ: کرم، قرمز و قهوه‌ای</p>
+<div class="details">
+<p>معدن: معادن مختلف</p>
+<p>فرآوری: طبیعی و تیشه‌ای</p>
+<p>کاربرد: نما و محوطه‌سازی</p>
+<p>ویژگی: بافت دانه‌ای طبیعی</p>
+</div>
+<a class="whatsapp" target="_blank" rel="noopener"
+href="https://wa.me/989113953274?text=سلام، درباره سنگ سنداستون سپنتا اطلاعات می‌خواهم.">
+استعلام قیمت در واتساپ
+</a>
+</div>
+</article>
+
+<!-- DECORATIVE -->
+<article class="stone" data-type="decorative">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=700" alt="سنگ دکوراتیو">
+<div class="info">
+<h3>سنگ‌های دکوراتیو</h3>
+<p>رنگ: متنوع و سفارشی</p>
+<div class="details">
+<p>معدن: بسته به نوع سنگ</p>
+<p>فرآوری: طبیعی و تزئینی</p>
+<p>کاربرد: دیوار داخلی و طراحی دکور</p>
+<p>ویژگی: طرح و بافت خاص</p>
+</div>
+<a class="whatsapp" target="_blank" rel="noopener"
+href="https://wa.me/989113953274?text=سلام، درباره سنگ‌های دکوراتیو سپنتا اطلاعات می‌خواهم.">
+استعلام قیمت در واتساپ
+</a>
+</div>
+</article>
+
+</div>
+
+<p class="note">
+سپنتا؛ انتخابی مطمئن برای زیبایی ساختمان شما<br>
+برای دریافت مشخصات دقیق هر محصول و موجودی روز با ما تماس بگیرید.
+</p>
+
+<script>
+(function(){
+const root=document.getElementById('sepanta-catalog');
+if(!root)return;
+const cards=[...root.querySelectorAll('.stone')];
+const buttons=[...root.querySelectorAll('.filter')];
+const search=root.querySelector('#stoneSearch');
+let selected='all';
+
+function update(){
+const q=search.value.trim().toLowerCase();
+let count=0;
+cards.forEach(card=>{
+const matchesType=selected==='all'||card.dataset.type===selected;
+const matchesText=card.innerText.toLowerCase().includes(q);
+card.style.display=matchesType&&matchesText?'':'none';
+if(matchesType&&matchesText)count++;
+});
+let empty=root.querySelector('.empty');
+if(!count){
+if(!empty){
+empty=document.createElement('p');
+empty.className='empty';
+empty.textContent='سنگی با این مشخصات پیدا نشد.';
+root.querySelector('#stoneGrid').appendChild(empty);
+}
+}else if(empty){empty.remove();}
+}
+
+buttons.forEach(btn=>{
+btn.addEventListener('click',()=>{
+selected=btn.dataset.type;
+buttons.forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+update();
+});
+});
+search.addEventListener('input',update);
+})();
+</script>
+</section>
+<!-- END SEPANTA STONE CATALOG -->
+
 <a href="https://wa.me/989113953274"
 target="_blank"
 rel="noopener"
