@@ -201,4 +201,44 @@ gift.onclick=function(){if(done)boom()};
 })();
 </script>
 <script>document.querySelectorAll("#gift").forEach(function(e,i){if(i)e.parentNode.remove()})</script>
+<style>
+#galaxy{display:flex;direction:ltr;overflow-x:auto;touch-action:pan-x pan-y;height:330px;align-items:center;border-radius:20px;background:radial-gradient(#fff 1px,transparent 1.5px) 0 0/37px 41px,linear-gradient(170deg,transparent 25%,#3b2a6b 42%,#8c7ab8 50%,#24416b 60%,transparent 78%),#05040c}
+.pl{flex:0 0 140px;text-align:center;animation:fl 4s ease-in-out infinite alternate;direction:rtl;cursor:pointer;font-size:13px}
+.pl i{display:block;width:100px;height:100px;margin:auto;border-radius:50%;box-shadow:inset -18px -14px 28px #000b,0 0 22px #d9c8ff88}
+@keyframes fl{from{translate:0 -45px}to{translate:0 45px}}
+#info{position:fixed;inset:0;background:#000e;z-index:100;display:none;overflow:auto;padding:40px 20px}
+#info i{display:block;height:230px;max-width:500px;margin:auto;border:2px solid #d9ae55}
+</style>
+<script>
+(function(){
+if(document.getElementById("galaxy"))return;
+var L=[
+["کوارتزیت افغانستان","#ddd8cc","#8a9a8a","کوارتزیت","سنگی دگرگونی، بسیار سخت و مقاوم در برابر خط‌وخش.","کانتر، پله، کف و دیوار شاخص"],
+["چینی سفید سوپر یونان","#f7f7f5","#c4c8cc","مرمر بلورین","سفید و روشن با رگه‌های کم‌رنگ.","فضای داخلی لوکس، لابی و دیوار"],
+["چینی سفید افغانستان","#efefec","#aeb2b4","مرمر بلورین","زمینهٔ سفید با بافت بلوری و رگه‌های طبیعی.","کف داخلی، دیوار و پله"],
+["مرمر کرمان","#e6d3a8","#a8783a","مرمر","رنگ گرم و لایه‌های زیبا، برخی نمونه‌ها نور را عبور می‌دهند.","دکور، دیوار نورپردازی‌شده و میز"],
+["تراورتن قرمز آذرشهر","#a2503a","#d89a78","تراورتن","رنگ قرمز گرم با بافت لایه‌ای و متخلخل.","نما، محوطه و دیوار"],
+["گرانیت مشکی نطنز","#17181a","#6c6f72","سنگ گرانیتی","تیره و دانه‌ای، سخت و مقاوم.","پله، کف پرتردد و نما"],
+["مرمریت پرشین سیلک","#b9ad9c","#efe6d6","مرمریت","رگه‌های نرم و ابریشمی با ظاهری شیک.","کف، دیوار و سرویس بهداشتی"],
+["گرانیت قرمز یزد","#8e3a32","#2b1b19","گرانیت","دانه‌بندی قرمز و تیره، مقاوم و بادوام.","پله، محوطه و نما"],
+["چینی اسکاتو","#e9e6df","#8d877c","سنگ چینی","زمینهٔ روشن با رگه‌های تیره‌تر.","دیوار دکوراتیو و کف داخلی"],
+["چینی بلو اسکای","#e3eaf0","#7f9cb8","سنگ چینی","زمینهٔ روشن با ته‌رنگ و رگه‌های آبی‌خاکستری.","دیوار، کانتر کم‌فشار و لابی"],
+["گرانیت فیروزه‌ای مشهد","#4f8f8c","#d5e4df","گرانیت","ته‌رنگ سبزآبی خاص با بافت دانه‌ای.","پله، نما و کف"]];
+var s=document.createElement("section");
+s.innerHTML='<h2>کهکشان سنگ</h2><p>بکشید و روی هر سیاره بزنید</p><div id="galaxy"></div><p><small>طرح‌ها نمادین‌اند و عکس محصول نیستند.</small></p>';
+var m=document.createElement("div");m.id="info";document.body.appendChild(m);
+L.forEach(function(a,i){
+var bg="repeating-linear-gradient("+(20+i*31)+"deg,transparent 0 17px,"+a[2]+" 18px 20px,transparent 22px 41px),radial-gradient("+a[2]+" 1px,transparent 2px) 0 0/9px 11px,"+a[1];
+var p=document.createElement("div");p.className="pl";p.style.animationDelay=-i*.8+"s";
+p.innerHTML='<i></i>'+a[0];p.firstChild.style.background=bg;
+p.onclick=function(){
+m.innerHTML='<i></i><h2>'+a[0]+'</h2><p><b>نوع:</b> '+a[3]+'<br>'+a[4]+'<br><b>کاربرد:</b> '+a[5]+'</p><p><small>رنگ و رگهٔ هر اسلب فرق دارد. برای موجودی و قیمت تماس بگیرید.</small></p><a class="btn" href="https://wa.me/989113953274?text='+encodeURIComponent("سلام، دربارهٔ "+a[0]+" سؤال دارم")+'">سؤال در واتساپ</a><a class="btn" id="x">بستن</a>';
+m.querySelector("i").style.background=bg;m.style.display="block";
+m.querySelector("#x").onclick=function(){m.style.display="none"};
+};
+s.querySelector("#galaxy").appendChild(p);
+});
+var all=document.querySelectorAll("section");all[all.length-1].before(s);
+})();
+</script>
 </body></html>
