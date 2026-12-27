@@ -241,4 +241,14 @@ s.querySelector("#galaxy").appendChild(p);
 var all=document.querySelectorAll("section");all[all.length-1].before(s);
 })();
 </script>
+<script>
+(function(){
+var t=new Date("2027-01-01T00:01:00+03:30").getTime()-Date.now();
+function clean(){
+document.querySelectorAll('.lights,.snow,span[style*="z-index: 99"]').forEach(function(e){e.remove()});
+document.querySelectorAll("#cd,section svg").forEach(function(e){var s=e.closest("section");if(s)s.remove()});
+}
+setTimeout(clean,Math.max(t,0));
+})();
+</script>
 </body></html>
